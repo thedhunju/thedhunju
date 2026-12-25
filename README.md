@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/45ea1733-0834-4674-842f-a23e69a301e5">
+  <img src="https://github.com/user-attachments/assets/45ea1733-0834-4674-842f-a23e69a301e5" alt="Pujan Shrestha profile banner">
   <br><br>
 
 </div>
@@ -12,7 +12,7 @@
 
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F?style=flat-square&logo=Instagram&logoColor=white)](https://instagram.com/plasma_drift)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pujan-shrestha-079b65398/)
-[![Discord](https://img.shields.io/badge/Discord-%235865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.com/users/dhunju.)
+[![Discord](https://img.shields.io/badge/Discord-%235865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.com/users/423426256965468161)
 [![Email](https://img.shields.io/badge/Email-%23D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:pujandhunju@gmail.com)
 
 
@@ -49,11 +49,12 @@
 
 ## 📊 GitHub Stats
 
-![](https://github-readme-stats.vercel.app/api?username=thedhunju&theme=dark&hide_border=true&show_icons=true)
-![](https://nirzak-streak-stats.vercel.app/?user=thedhunju&theme=dark&hide_border=true)
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=thedhunju&theme=dark&hide_border=true&layout=compact&langs_count=6)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=thedhunju&theme=dark&hide_border=true&show_icons=true)
+![GitHub Streak](https://nirzak-streak-stats.vercel.app/?user=thedhunju&theme=dark&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=thedhunju&theme=dark&hide_border=true&layout=compact&langs_count=6)
 
 </div>
+
 ---
 
 <div align="center">
