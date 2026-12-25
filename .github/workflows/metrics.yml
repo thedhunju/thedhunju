@@ -80,8 +80,10 @@ jobs:
           committer_branch: metrics-output
           committer_message: "chore: update metrics [skip ci]"
           extras_css: |
-            svg { background: #0d1117; color: #c9d1d9; }
-            .h-details, .field, text, h2 { color: #c9d1d9 !important; fill: #c9d1d9 !important; }
+            svg { color: #c9d1d9; }
+            h1, h2, h3 { color: #58a6ff !important; }
+            .field svg { fill: #8b949e !important; }
+            .field.language.details small { color: #8b949e !important; }
             .items-wrapper > section:nth-child(1) > h1.field,
             .items-wrapper > section:nth-child(1) > .row > section:nth-child(1) > .field:nth-child(2),
             .items-wrapper > section:nth-child(2) > .row > section:nth-child(1) > .field:nth-child(3),
