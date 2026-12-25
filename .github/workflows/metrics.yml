@@ -1,0 +1,63 @@
+name: Generate Metrics
+
+on:
+  schedule:
+    - cron: "27 0 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+jobs:
+  generate:
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: create output directory
+        run: mkdir -p dist
+
+      - name: generate light metrics svg
+        uses: lowlighter/metrics@latest
+        with:
+          token: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
+          user: thedhunju
+          template: classic
+          base: header, activity, community, repositories
+          plugin_languages: yes
+          plugin_languages_limit: 6
+          plugin_languages_details: percentage
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: half-year
+          config_twemoji: yes
+          filename: dist/github-metrics-light.svg
+          output_action: none
+
+      - name: generate dark metrics svg
+        uses: lowlighter/metrics@latest
+        with:
+          token: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
+          user: thedhunju
+          template: classic
+          base: header, activity, community, repositories
+          plugin_languages: yes
+          plugin_languages_limit: 6
+          plugin_languages_details: percentage
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: half-year
+          config_twemoji: yes
+          filename: dist/github-metrics-dark.svg
+          output_action: none
+          extras_css: |
+            svg { background: #0d1117; color: #c9d1d9; }
+            .h-details, .field, text, h2 { color: #c9d1d9 !important; fill: #c9d1d9 !important; }
+
+      - name: push metrics svgs to metrics-output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: metrics-output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

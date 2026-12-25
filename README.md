@@ -49,9 +49,11 @@
 
 ## 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=thedhunju&theme=dark&hide_border=true&show_icons=true)
-![GitHub Streak](https://nirzak-streak-stats.vercel.app/?user=thedhunju&theme=dark&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=thedhunju&theme=dark&hide_border=true&layout=compact&langs_count=6)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/thedhunju/thedhunju/metrics-output/github-metrics-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/thedhunju/thedhunju/metrics-output/github-metrics-light.svg">
+  <img alt="GitHub Stats" src="https://raw.githubusercontent.com/thedhunju/thedhunju/metrics-output/github-metrics-light.svg">
+</picture>
 
 </div>
 
